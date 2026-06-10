@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="status-bar">
+      <span id="status-text">番茄时间</span>
+      <span id="pomodoro-count">已完成: 0</span>
+    </div>
+
+    <div class="timer-display">
+      <div id="timer">25:00</div>
+    </div>
+
+    <div class="mode-buttons">
+      <button class="mode-btn active" data-mode="pomodoro" data-time="25">番茄</button>
+      <button class="mode-btn" data-mode="short" data-time="5">短休息</button>
+      <button class="mode-btn" data-mode="long" data-time="15">长休息</button>
+    </div>
+
+    <div class="control-buttons">
+      <button id="start-btn" class="control-btn primary">开始</button>
+      <button id="pause-btn" class="control-btn" disabled>暂停</button>
+      <button id="reset-btn" class="control-btn">重置</button>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
